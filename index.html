@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECDSA Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>ECDSA Digital Signature Simulation 🔑</h1>
+
+    <div class="card">
+        <h2>1. Key Generation</h2>
+        <button id="gen-keys-btn">Generate Key Pair</button>
+        <div class="key-pair">
+            <strong>Private Key (d):</strong>
+            <textarea id="private-key" rows="2" readonly placeholder="Your secret key will appear here..."></textarea>
+            <strong>Public Key (Q):</strong>
+            <textarea id="public-key" rows="3" readonly placeholder="Your public key will appear here..."></textarea>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>2. Sign a Message</h2>
+        <strong>Enter Message:</strong>
+        <textarea id="message-sign" rows="4">Hello, this is my secret message!</textarea>
+        <button id="sign-btn">Sign Message</button>
+        <strong>Signature (r, s):</strong>
+        <div class="signature">
+            <span>r:</span> <textarea id="sig-r" rows="2" readonly placeholder="Signature component 'r'"></textarea>
+            <span>s:</span> <textarea id="sig-s" rows="2" readonly placeholder="Signature component 's'"></textarea>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>3. Verify the Signature</h2>
+        <strong>Message to Verify:</strong>
+        <textarea id="message-verify" rows="4" placeholder="Copy the exact message here..."></textarea>
+        <strong>Public Key to Use:</strong>
+        <textarea id="public-key-verify" rows="3" placeholder="Copy the public key here..."></textarea>
+        <strong>Signature to Check:</strong>
+        <div class="signature">
+            <span>r:</span> <textarea id="sig-r-verify" rows="2" placeholder="Copy 'r' here..."></textarea>
+            <span>s:</span> <textarea id="sig-s-verify" rows="2" placeholder="Copy 's' here..."></textarea>
+        </div>
+        <button id="verify-btn">Verify Signature</button>
+        <h3 id="status">Status: (Pending)</h3>
+    </div> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/elliptic/6.5.4/elliptic.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-sha256/0.9.0/sha256.min.js"></script>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
+
+    </body>
+</html>

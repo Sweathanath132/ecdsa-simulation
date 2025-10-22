@@ -1,0 +1,118 @@
+/* --- Global Styles --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #F5F5F7; /* Secondary Background */
+    color: #1D1D1F; /* Primary Text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Typography --- */
+h1 {
+    font-size: 2.5em;
+    font-weight: 600;
+    color: #1D1D1F; /* Primary Text */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #1D1D1F; /* Primary Text */
+    border-bottom: 1px solid #E5E5EA; /* Borders / Lines */
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+strong, span {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: #8E8E93; /* Secondary Text */
+    margin-top: 10px;
+    display: inline-block;
+}
+
+/* --- Card Layout --- */
+.card {
+    background: #FFFFFF; /* Primary Background */
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    padding: 25px 30px;
+    margin: 15px;
+    width: 100%;
+    max-width: 700px;
+    box-sizing: border-box;
+}
+
+/* --- Buttons --- */
+button {
+    background-color: #007AFF; /* Action Blue */
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    margin: 10px 0;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker shade of Action Blue */
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* --- Textareas --- */
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #E5E5EA; /* Borders / Lines */
+    border-radius: 8px;
+    font-family: 'SF Mono', 'Courier New', Courier, monospace;
+    font-size: 0.95em;
+    box-sizing: border-box;
+    background-color: #FFFFFF; /* Primary Background */
+    resize: vertical;
+}
+
+textarea[readonly] {
+    background-color: #F5F5F7; /* Secondary Background */
+    color: #8E8E93; /* Secondary Text */
+    cursor: default;
+}
+
+/* --- Status Message --- */
+/* This is the default "pending" state */
+h3#status {
+    font-size: 1.2em;
+    text-align: center;
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    background-color: #F5F5F7; /* Secondary Background */
+    color: #1D1D1F; /* Primary Text */
+    transition: all 0.3s ease;
+}
+
+/* We add new classes for the VALID and INVALID states */
+h3#status.valid {
+    background-color: #34C759; /* Success Green */
+    color: #FFFFFF;
+}
+
+h3#status.invalid {
+    background-color: #FF3B30; /* Error Red */
+    color: #FFFFFF;
+}
